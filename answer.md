@@ -100,3 +100,5 @@ SELECT * FROM customers LIMIT 1;
 | total_revenue | average_order_amount | maximum_order | minimum_order | total_orders_in_june |
 | ------------- | -------------------- | ------------- | ------------- | -------------------- |
 | 182.87        | 22.86                | 38.97         | 12.99         | 8                    |
+
+
